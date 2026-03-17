@@ -1,0 +1,2 @@
+SHOP:monty hardware
+DEBIT|employee|90000.0|Salary|17-03-2026 18:41

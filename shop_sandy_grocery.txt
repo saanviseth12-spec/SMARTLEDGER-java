@@ -1,0 +1,2 @@
+SHOP:sandy grocery
+CREDIT|wheat|10000.0|Sales|17-03-2026 18:40
