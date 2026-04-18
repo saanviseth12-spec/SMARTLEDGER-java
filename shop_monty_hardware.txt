@@ -1,2 +1,4 @@
 SHOP:monty hardware
 DEBIT|employee|90000.0|Salary|17-03-2026 18:41
+CREDIT|stock|9088.0|Investment|18-03-2026 16:19
+CREDIT|staff|1800.0|Service|27-03-2026 20:44
